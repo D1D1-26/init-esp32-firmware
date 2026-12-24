@@ -1,0 +1,14 @@
+# Rahasia
+credentials*.json
+secrets.h
+.env
+*.pem
+*.key
+*.psk
+
+# Hasil build dan cadangan firmware
+build/
+backup/
+*.bin
+*.elf
+*.map
